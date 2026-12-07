@@ -6,3 +6,12 @@ scramble -> 22 moves: F2 L' D' L' U' B D L2 F R U F2 U L2 U F2 L2 B2 U B2 U2 F2
 3x3 whole solve, replay, undo PASS
 2x2 autoplay pause/resume PASS
 JS errors: []
+
+V1.0.2 regression checks (JavaScript sandbox):
+- 2x2 solve from color state: PASS (5 moves)
+- 3x3 solve from 20-move scramble: PASS (22 moves)
+- Local preview markup: 8/8 PASS
+- Glossy sticker geometry/colors: GPU/CPU PASS
+- Variant loader: 7 mocked paths PASS; stale async load cancellation PASS
+- Syntax and standalone/PWA consistency checks: PASS
+- Real browser rendering with cubing.js CDN, physical iPad/Safari: not verified in this environment.

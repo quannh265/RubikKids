@@ -1,8 +1,9 @@
-const CACHE_NAME = 'rubikkids-shell-v2';
+const CACHE_NAME = 'rubikkids-shell-v3';
 const APP_SHELL = [
   './',
   './index.html',
   './app.js',
+  './variant-view.js',
   './engine.js',
   './manifest.webmanifest',
   './icons/rubikkids-192.png',
