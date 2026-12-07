@@ -1,0 +1,17 @@
+{
+  "name": "RubikKids · Trợ lý giải Rubik 3D",
+  "short_name": "RubikKids",
+  "description": "Học giải Rubik từng bước với mô hình 3D dành cho trẻ em.",
+  "lang": "vi",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#f6f7fb",
+  "background_color": "#f5f7fc",
+  "icons": [
+    { "src": "./icons/rubikkids-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "./icons/rubikkids-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

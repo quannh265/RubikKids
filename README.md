@@ -33,3 +33,12 @@ Thư viện tùy chọn: cubing.js, https://js.cubing.net/ (xem giấy phép th�
 - Kiểm thử Chromium: 2×2, 3×3, 4×4 (xoay và xoay ngược); giải 3×3 từ màu xáo trộn 20 động tác thành 22 bước, kiểm tra sau mỗi bước, xem thử/quay lại; 2×2 tự chạy/tạm dừng/tiếp tục. Không có lỗi JavaScript. Chromium môi trường kiểm thử dùng CPU, chưa xác minh nhánh WebGL trên thiết bị thật.
 - Chạy lại kiểm thử UI: cài Python Playwright và Chromium (`pip install playwright`, `playwright install chromium`), sau đó `python test_ui.py`. Đặt biến `CHROMIUM_PATH` nếu dùng Chromium hệ thống.
 - Mã nguồn V1.0.1 được lưu trên GitHub; chưa triển khai GitHub Pages.
+
+## Cài trên iPad như ứng dụng
+
+1. Triển khai thư mục này trên HTTPS, ví dụ GitHub Pages, Netlify hoặc Cloudflare Pages. Camera trực tiếp cần HTTPS hoặc `localhost`.
+2. Mở `index.html` bằng Safari trên iPad.
+3. Chạm **Chia sẻ** → **Thêm vào Màn hình chính** → **Thêm**.
+4. Mở RubikKids từ biểu tượng mới để chạy toàn màn hình.
+
+Ứng dụng lưu app shell và bộ giải nội bộ để có thể mở lại khi mất mạng. Mô hình các loại Rubik đặc biệt dùng CDN `cubing.js`, nên vẫn cần Internet nếu tài nguyên đó chưa được trình duyệt lưu lại.
